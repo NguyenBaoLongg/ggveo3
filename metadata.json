@@ -1,0 +1,8 @@
+
+{
+  "name": "VeoFlow - Advanced AI Influencer Video Studio",
+  "description": "A professional-grade dashboard for batch processing AI video generations using Gemini Veo 3. Features standard image-to-video pipelines and an advanced two-step AI Influencer workflow for identity locking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
